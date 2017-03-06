@@ -1,3 +1,7 @@
-## **Ideér:** 
-morgon checklista, Träningsmål och schema.
+## **Träningsmål och schema** 
+
+**Funktioner: ** 
+Lägga till mål, se sina prestationer, jämföra med vänner.
+
+
 
