@@ -1,6 +1,6 @@
 ## **Träningsmål och schema** 
 
-**Funktioner: ** 
+**Funktioner:** 
 Lägga till mål, se sina prestationer, jämföra med vänner.
 
 
