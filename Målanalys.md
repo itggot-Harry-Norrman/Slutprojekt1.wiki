@@ -4,4 +4,4 @@
 
 **2.5 Mål hos beställare:** Ge de som tränar hos dem en bättre vy över hur de utvecklas, ge dem ett verktyg för att både se hur mycket de tränar samt hur bra det går i träningen. Få ut mycket reklam och liknande till användarna.
 
-**2.6 Konflikter mellan målen:** Reklam uppskattas inte, 
+**2.6 Konflikter mellan målen:** Reklam uppskattas inte.
