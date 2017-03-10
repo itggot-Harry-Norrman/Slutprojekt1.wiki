@@ -14,7 +14,9 @@
 
 Erika 29 har tänkt börja träna inför sommaren för att uppnå sin Beach Body 2017 men hon har oturligt nog knappt tränat innan. När hon var mindre spelade hon basket och kan därför en del om konditionsträning. Erika har dock aldrig varit bra på att hålla kosten och behöver därför hjälp med vad hon ska äta och hur mycket hon ska äta. Hon fick höra talas om **GymPal** ifrån en kompis som på ett halvår hade förvandlats ifrån en soffpotatis till en fitness gud. 
 
-Oliver 32 
+**Scenarion:**  
+
+
 
 
 
