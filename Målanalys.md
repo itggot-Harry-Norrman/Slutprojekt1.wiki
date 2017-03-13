@@ -16,10 +16,15 @@ Erika 29 har tänkt börja träna inför sommaren för att uppnå sin Beach Body
 
 **Scenarion:**  
 
-Scenario 1: Anders ska in på **GymPal** för att se några rekommendationer på vad han kan kan äta eftersom han aldrig kan komma på vad man ska äta.
+**Scenario 1:** Anders ska in på **GymPal** för att se några rekommendationer på vad han kan kan äta eftersom han aldrig kan komma på vad man ska äta.
 
-Scenario 2: Anders har precis kommit hem från jobbet efter en lång arbetsdag och tänker kolla på lite tv men då kommer han på att han kanske måste sova så han går in på sin **GymPal** app och ser att han ska lägga sig om en halvtimme för att få tillräckligt med sömn.
+**Scenario 2:** Anders har precis kommit hem från jobbet efter en lång arbetsdag och tänker kolla på lite tv men då kommer han på att han kanske måste sova så han går in på sin **GymPal** app och ser att han ska lägga sig om en halvtimme för att få tillräckligt med sömn.
 
+**Scenario 3:** Erika ska precis börja träna för första gången men vet inte vad hon ska göra så hon går in på **GymPal** och väljer en kroppsdel hon ska träna och får sedan ett förslag på övningar.
+
+**Scenario 4:** Erika har haft en stressig dag och är inte säker på om hon ska träna så hon går in på sin **GymPal** och ser att hon har en notifikation så hon drar direkt till gymmet.
+
+**Scenario 5:** Erika 
 
 
 
