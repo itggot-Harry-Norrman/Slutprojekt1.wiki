@@ -24,7 +24,7 @@ Erika 29 har tänkt börja träna inför sommaren för att uppnå sin Beach Body
 
 **Scenario 4:** Erika har haft en stressig dag och är inte säker på om hon ska träna så hon går in på sin **GymPal** och ser att hon har en notifikation så hon drar direkt till gymmet.
 
-**Scenario 5:** Erika 
+**Scenario 5:** Erika har nu tränat i två veckor och har börjat få lite erfarenhet så hon vill lägga in ett mål i sin **GymPal** app så hon går in på appen och lägger in som ett mål att hon ska lyfta 5kg mer på sin squat inom 1 månad 
 
 
 
