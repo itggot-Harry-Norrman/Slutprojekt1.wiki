@@ -16,6 +16,10 @@ Erika 29 har tänkt börja träna inför sommaren för att uppnå sin Beach Body
 
 **Scenarion:**  
 
+Scenario 1: Anders ska in på **GymPal** för att se några rekommendationer på vad han kan kan äta eftersom han aldrig kan komma på vad man ska äta.
+
+Scenario 2: Anders har precis 
+
 
 
 
