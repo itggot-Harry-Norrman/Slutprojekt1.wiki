@@ -6,19 +6,19 @@ Gränssnittet ska vara lätt att följa och inte innehålla onödiga saker. Anv�
 
 # Huvudkomponenter: 
 
-Kort: Ofta textinformation kan dock innehålla de flesta funktioner som inte passar till resten av gränssnittet. 
+**Kort:** Ofta textinformation kan dock innehålla de flesta funktioner som inte passar till resten av gränssnittet. 
 
 Utseende: Har en skugga svart 75% opacitet, 5 pixlars blur, 3px nedanför kortet. Ska hållas så simpla som möjligt.  
 
 ![Card](http://i.imgur.com/6TSwTgC.png)
 
-Knappar: Aktiverar olika funktioner, Bekräftar saker.
+**Knappar:** Aktiverar olika funktioner, Bekräftar saker.
 
 Utseende: Ingen skugga, platta, har ett kort beskrivande namn. Oaktiverad 50% opacitet. Aktiverad 100% opacitet.
 
 ![Button](http://i.imgur.com/IxEguMr.png)
 
-Titlar: Ska beskriva nuvarande sidas funktioner
+**Titlar:** Ska beskriva nuvarande sidas funktioner simpelt. 
 
 Utseende: Storlek 1.5em, ska vara centrerade på sidans topp, 
 
