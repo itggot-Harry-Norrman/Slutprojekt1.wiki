@@ -42,6 +42,12 @@ Utseende: En titel med linjer som separerar dem, linjerna ska ha samma färg som
 
 ![List](http://i.imgur.com/AXt3S2k.png)
 
+**Meny:** Huvudnavigationen i applikationen, skriven som lista. 
+
+Utseende: Beter sig som ett kort som syns vid klick av meny, har en header i applikationens accentfärg. 
+
+![Menu](http://i.imgur.com/iq64Nfg.png)
+
 **Sekundär meny:** Ett card skriven i en lista, används oftast till specialknappar eller fab. 
 
 Utseende: Lättare än resten av gränssnittet, måste vara skriven i en lista, väldigt enkel information står i sekundärmenyer, samma skugga som i cards.
