@@ -14,7 +14,7 @@ Utseende: Har en skugga svart 75% opacitet, 5 pixlars blur, 3px nedanför kortet
 
 Knappar: Aktiverar olika funktioner, Bekräftar saker.
 
-Utseende: Ingen skugga, platta, har ett kort beskrivande namn.
+Utseende: Ingen skugga, platta, har ett kort beskrivande namn. Oaktiverad 50% opacitet. Aktiverad 100% opacitet.
 
 ![button](http://i.imgur.com/IxEguMr.png)
 
