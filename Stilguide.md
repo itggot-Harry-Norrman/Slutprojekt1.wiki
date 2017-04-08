@@ -8,10 +8,17 @@ Gränssnittet ska vara lätt att följa och inte innehålla onödiga saker. Anv�
 
 Kort: Ofta textinformation kan dock innehålla de flesta funktioner som inte passar till resten av gränssnittet. 
 
-Har en skugga svart 75% opacitet, 5 pixlars blur, 3px nedanför kortet.   
+Utseende: Har en skugga svart 75% opacitet, 5 pixlars blur, 3px nedanför kortet. Ska hållas så simpla som möjligt.  
 
 ![card](http://i.imgur.com/6TSwTgC.png)
 
+Knappar: Aktiverar olika funktioner, Bekräftar saker.
+
+Utseende: Ingen skugga, platta, har ett kort beskrivande namn.
+
+![button](http://i.imgur.com/IxEguMr.png)
+
+Knappar: 
 # Färger:
 
 Bakgrund ska alltid vara: #2D2D2D, Accentfärger: #00898E, Textfärg: #95989A, Textfärg i fokus: #FFFFFF, Färg för cards: #161616.
