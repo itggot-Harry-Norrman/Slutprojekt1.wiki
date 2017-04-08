@@ -10,15 +10,20 @@ Kort: Ofta textinformation kan dock innehålla de flesta funktioner som inte pas
 
 Utseende: Har en skugga svart 75% opacitet, 5 pixlars blur, 3px nedanför kortet. Ska hållas så simpla som möjligt.  
 
-![card](http://i.imgur.com/6TSwTgC.png)
+![Card](http://i.imgur.com/6TSwTgC.png)
 
 Knappar: Aktiverar olika funktioner, Bekräftar saker.
 
 Utseende: Ingen skugga, platta, har ett kort beskrivande namn. Oaktiverad 50% opacitet. Aktiverad 100% opacitet.
 
-![button](http://i.imgur.com/IxEguMr.png)
+![Button](http://i.imgur.com/IxEguMr.png)
 
-Knappar: 
+Titlar: Ska beskriva nuvarande sidas funktioner
+
+Utseende: Storlek 1.5em, ska vara centrerade på sidans topp, 
+
+![Title](http://i.imgur.com/hzMyuvf.png)
+
 # Färger:
 
 Bakgrund ska alltid vara: #2D2D2D, Accentfärger: #00898E, Textfärg: #95989A, Textfärg i fokus: #FFFFFF, Färg för cards: #161616.
