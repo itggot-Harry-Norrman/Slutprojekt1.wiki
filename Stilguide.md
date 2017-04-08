@@ -42,9 +42,13 @@ Utseende: En titel med linjer som separerar dem, linjerna ska ha samma färg som
 
 ![List](http://i.imgur.com/AXt3S2k.png)
 
+**Sekundär meny:** Ett card skriven i en lista,
+
+![Sec menu](http://i.imgur.com/xaRWAoL.png)
+
 # Färger:
 
-Bakgrund ska alltid vara: #2D2D2D, Accentfärger: #00898E, Textfärg: #95989A, Textfärg i fokus: #FFFFFF, Färg för cards: #161616.
+Bakgrund ska alltid vara: #2D2D2D, Accentfärger: #00898E, Textfärg: #95989A, Textfärg i fokus: #FFFFFF, Färg för cards: #161616, Bakgrundsfärg sekundär meny: #E4E4E4, 
 
 
 
