@@ -30,6 +30,12 @@ Utseende: Rund med en ikon inuti, bakgrundsfärg - Accentfärgen i applikationen
 
 ![Special-button](http://i.imgur.com/8wYidxC.png)
 
+**Floating action button:** Ska uppfylla en funktion genom hela applikationen, Någon sorts ruta poppar upp på skärmen antingen ifrån knappen eller i mitten av applikationen. 
+
+Utseende: Samma utseende som en specialknapp men ungefär 20% större. 
+
+![FAB](http://i.imgur.com/7isRShu.png)
+
 # Färger:
 
 Bakgrund ska alltid vara: #2D2D2D, Accentfärger: #00898E, Textfärg: #95989A, Textfärg i fokus: #FFFFFF, Färg för cards: #161616.
