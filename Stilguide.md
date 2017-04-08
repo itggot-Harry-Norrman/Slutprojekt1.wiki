@@ -26,7 +26,7 @@ Utseende: Storlek 1.5em, ska vara centrerade på sidans topp,
 
 **Special-knappar:** Funktioner som finns genom hela applikationen, ska enkelt kunna nås var som helst i applikationen. Användaren ska lätt förstå vad kanppen gör.
 
-Utseende: Rund med en ikon inuti
+Utseende: Rund med en ikon inuti, bakgrundsfärg - Accentfärgen i applikationen, skugga svart 75% opacitet 5 pixlars blur, 2px höger 2px ner. 
 
 ![Special-button](http://i.imgur.com/8wYidxC.png)
 
