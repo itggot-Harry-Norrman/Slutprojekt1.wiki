@@ -24,6 +24,8 @@ Utseende: Storlek 1.5em, ska vara centrerade på sidans topp,
 
 ![Title](http://i.imgur.com/hzMyuvf.png)
 
+**Special-knappar:** Funktioner som finns genom hela applikationen, ska enkelt kunna nås var som helst i applikationen
+
 # Färger:
 
 Bakgrund ska alltid vara: #2D2D2D, Accentfärger: #00898E, Textfärg: #95989A, Textfärg i fokus: #FFFFFF, Färg för cards: #161616.
