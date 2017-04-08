@@ -24,7 +24,11 @@ Utseende: Storlek 1.5em, ska vara centrerade på sidans topp,
 
 ![Title](http://i.imgur.com/hzMyuvf.png)
 
-**Special-knappar:** Funktioner som finns genom hela applikationen, ska enkelt kunna nås var som helst i applikationen
+**Special-knappar:** Funktioner som finns genom hela applikationen, ska enkelt kunna nås var som helst i applikationen. Användaren ska lätt förstå vad kanppen gör.
+
+Utseende: Rund med en ikon inuti
+
+![Special-button](http://i.imgur.com/8wYidxC.png)
 
 # Färger:
 
