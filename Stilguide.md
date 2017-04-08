@@ -4,9 +4,13 @@ Enkelt, Minimalistiskt och tyst.
 
 Gränssnittet ska vara lätt att följa och inte innehålla onödiga saker. Användare av gränssnittet ska inte uppleva det som skrikande med för mycket funktioner applikationer ska vara barebone för att göra så att användaren har det lätt att börja med gränssnittet.
 
-# Huvudfunktioner: 
-![card](./misc/card.png)
-Kort: Ofta textinformation
+# Huvudkomponenter: 
+
+Kort: Ofta textinformation kan dock innehålla de flesta funktioner som inte passar till resten av gränssnittet. 
+
+Har en skugga svart 75% opacitet, 5 pixlars blur, 3px nedanför kortet.   
+
+![card](http://i.imgur.com/6TSwTgC.png)
 
 # Färger:
 
