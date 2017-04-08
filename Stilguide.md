@@ -42,7 +42,9 @@ Utseende: En titel med linjer som separerar dem, linjerna ska ha samma färg som
 
 ![List](http://i.imgur.com/AXt3S2k.png)
 
-**Sekundär meny:** Ett card skriven i en lista,
+**Sekundär meny:** Ett card skriven i en lista, används oftast till specialknappar eller fab. 
+
+Utseende: Lättare än resten av gränssnittet, måste vara skriven i en lista, väldigt enkel information står i sekundärmenyer. 
 
 ![Sec menu](http://i.imgur.com/xaRWAoL.png)
 
