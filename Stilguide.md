@@ -1,7 +1,7 @@
 # Huvudprinciper: 
 Enkelt, Minimalistiskt och tyst.
 
-Gränssnittet ska vara lätt att följa med 
+Gränssnittet ska vara lätt att följa och inte innehålla onödiga saker. Användare av gränssnittet ska inte uppleva det som skrikande med för mycket funktioner applikationer ska vara barebone för att göra så att användaren har det lätt att börja med gränssnittet.
 
 
 # Färger:
