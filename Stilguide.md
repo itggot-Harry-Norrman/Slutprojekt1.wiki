@@ -44,7 +44,7 @@ Utseende: En titel med linjer som separerar dem, linjerna ska ha samma färg som
 
 **Sekundär meny:** Ett card skriven i en lista, används oftast till specialknappar eller fab. 
 
-Utseende: Lättare än resten av gränssnittet, måste vara skriven i en lista, väldigt enkel information står i sekundärmenyer. 
+Utseende: Lättare än resten av gränssnittet, måste vara skriven i en lista, väldigt enkel information står i sekundärmenyer, samma skugga som i cards.
 
 ![Sec menu](http://i.imgur.com/xaRWAoL.png)
 
