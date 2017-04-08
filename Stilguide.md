@@ -36,6 +36,12 @@ Utseende: Samma utseende som en specialknapp men ungefär 20% större.
 
 ![FAB](http://i.imgur.com/7isRShu.png)
 
+**Listor:** En rad olika undertitlar ofta länkar, Separeras med linjer.
+
+Utseende: En titel med linjer som separerar dem, linjerna ska ha samma färg som texten och vara 2px bred.
+
+![List](http://i.imgur.com/AXt3S2k.png)
+
 # Färger:
 
 Bakgrund ska alltid vara: #2D2D2D, Accentfärger: #00898E, Textfärg: #95989A, Textfärg i fokus: #FFFFFF, Färg för cards: #161616.
