@@ -10,7 +10,7 @@ Gränssnittet ska vara lätt att följa och inte innehålla onödiga saker. Anv�
 
 Utseende: Har en skugga svart 75% opacitet, 5 pixlars blur, 3px nedanför kortet. Ska hållas så simpla som möjligt.  
 
-![Card](http://i.imgur.com/6TSwTgC.png)
+![Card](http://i.imgur.com/6TSwTgC.png) ![Card 2](http://i.imgur.com/sl4ar7G.png)
 
 **Knappar:** Aktiverar olika funktioner, Bekräftar saker.
 
