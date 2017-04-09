@@ -58,5 +58,7 @@ Utseende: Lättare än resten av gränssnittet, måste vara skriven i en lista, 
 
 Bakgrund ska alltid vara: #2D2D2D, Accentfärger: #00898E, Textfärg: #95989A, Textfärg i fokus: #FFFFFF, Färg för cards: #161616, Bakgrundsfärg sekundär meny: #E4E4E4, 
 
+# Text: 
 
+Typsnitt: Roboto light på huvudtexter, Roboto regular på titlar, Roboto bold vid text man vill ha mer uppmärksammad
 
